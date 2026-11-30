@@ -1,0 +1,32 @@
+// ** Copyright (C) 2020, OpenEyes Foundation. This file is part of OpenEyes.
+// ** OpenEyes is free software; and is distributed, WITHOUT ANY WARRANTY under the terms of AGPL 3.0 licence.
+
+@use "openeyes/mix" as *;
+
+// Provide a bar graphic to show a percentage
+// <div>
+.oe-percentage {
+	@include flex( center, flex-start );
+	height:18px; // match icon
+	width:100%;
+	padding:1px;
+	border: 2px solid darkgrey;
+	border-radius: 3px;
+
+	// span 
+	// width set as percentage in DOM.
+	.percent-bar {
+		display:block;
+		height:100%;
+		background-color: darkblue;
+		width:2px;
+
+		&.green {
+			background-color: darkgreen;
+		}
+		&.red {
+			background-color: darkred;
+		}
+	}
+}	
+
